@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <link rel="stylesheet" href="../css/bootstrap.min.css" />
+  <link rel="stylesheet" href="../css/style.css" class="rel" />
+  <link rel="stylesheet" href="../css/navbar_animation.css" class="rel" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Kanit&family=Poppins:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css"
+    integrity="sha384-AYmEC3Yw5cVb3ZcuHtOA93w35dYTsvhLPVnYs9eStHfGJvOvKxVfELGroGkvsg+p" crossorigin="anonymous" />
+  <title>Contact - Countrylink</title>
+</head>
+<body style="background: linear-gradient(135deg, #e0f7fa 0%, #f8fafc 100%); min-height: 100vh;">
+  <!-- NAVBAR (from index.html) -->
+<section class="navbar-sec">
+  <nav class="navbar navbar-expand-lg fixed-top navbar-light ">
+    <div class="container">
+      <button class="navbar-toggler text-danger third-button" type="button" data-toggle="collapse"
+        data-target="#navbarSupportedContent22" aria-controls="navbarSupportedContent22" aria-expanded="false"
+        aria-label="Toggle navigation">
+        <div class="animated-icon3"><span></span><span></span><span></span></div>
+      </button>
+      <a class="navbar-brand" href="#">
+        <img src="../img/countrylink-logo.png" alt="Countrylink Logo" height="45">
+      </a>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent22">
+        <ul class="navbar-nav ml-auto">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="../complaint.html">Complaint</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown"
+              aria-expanded="false">Plans</a>
+            <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <a class="dropdown-item" href="../internet plan.html">Internet plans</a>
+              <a class="dropdown-item" href="../ott.html">OTT subscriptions</a>
+              <div class="dropdown-divider"></div>
+              <a class="dropdown-item" href="#">Combo plans</a>
+            </div>
+          </li>
+          <li class="nav-item active"><a class="nav-link" href="../contact.html">Contact Us</a></li>
+          <li class="nav-item"><a href="../registration.html" type="button" class="btn tombol">Sign up</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</section>
+
+  <!-- CONTACT FORM SECTION (modern, responsive) -->
+  <section class="contact-section py-5" style="margin-top:140px; margin-bottom:40px;">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8 col-md-10">
+          <div class="card shadow-lg border-0 rounded-4 p-4 bg-white">
+            <div class="row g-0 align-items-center">
+              <div class="col-md-4 pe-md-4 mb-4 mb-md-0">
+                <h2 class="mb-3 text-start" style="color:#061e32; font-weight:700;">Get in Touch</h2>
+                <p class="mb-4 text-start" style="color:#333;">Fill up the form to get in touch with us.</p>
+              </div>
+              <div class="col-md-8">
+                <form id="contactForm" action="../send_contact.php" method="POST" autocomplete="off">
+                  <div class="row g-3">
+                    <div class="col-md-6 d-flex flex-column align-items-start">
+                      <label for="name" class="form-label ms-1">Name*</label>
+                      <input type="text" class="form-control" id="name" name="name" placeholder="Enter your Name" required>
+                    </div>
+                    <div class="col-md-6 d-flex flex-column align-items-start">
+                      <label for="phone" class="form-label ms-1">Phone*</label>
+                      <input type="text" class="form-control" id="phone" name="number" placeholder="+91 1234567890" required>
+                    </div>
+                    <div class="col-md-6 d-flex flex-column align-items-start">
+                      <label for="email" class="form-label ms-1">Email*</label>
+                      <input type="email" class="form-control" id="email" name="email" placeholder="youremail@gmail.com" required>
+                    </div>
+                    <div class="col-md-6 d-flex flex-column align-items-start">
+                      <label for="subject" class="form-label ms-1">Subject</label>
+                      <input type="text" class="form-control" id="subject" name="subject" placeholder="Inquiry">
+                    </div>
+                    <div class="col-12 d-flex flex-column align-items-start">
+                      <label for="message" class="form-label ms-1">Message*</label>
+                      <textarea class="form-control" id="message" name="text" rows="5" placeholder="Enter your Message" required></textarea>
+                    </div>
+                  </div>
+                  <div class="d-grid mt-4">
+                    <button type="submit" class="btn btn-primary btn-lg" style="background:#061e32; border:none;">SEND MESSAGE</button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-10 mt-4 mt-lg-0">
+          <div class="card shadow-lg border-0 rounded-4 p-4 bg-primary text-white h-100">
+            <h4 class="mb-3 text-center fw-bold" style="letter-spacing:1px;">Reach Us</h4>
+            <ul class="list-unstyled mb-4 ps-0 text-center">
+              <li class="mb-2 d-flex align-items-center justify-content-center gap-2" style="font-size:1.08em;">
+                <i class="fas fa-envelope me-2" style="color:#fff; font-size:1.2em;"></i>
+                <span style="font-weight:500;">countrylinkq@gmail.com</span>
+              </li>
+              <li class="mb-2 d-flex align-items-center justify-content-center gap-2" style="font-size:1.08em;">
+                <i class="fas fa-phone me-2" style="color:#fff; font-size:1.2em;"></i>
+                <span style="font-weight:500;">+91 9765009850</span>
+              </li>
+              <li class="d-flex align-items-center justify-content-center gap-2" style="font-size:1.08em;">
+                <i class="fas fa-map-marker-alt me-2" style="color:#fff; font-size:1.2em;"></i>
+                <span style="font-weight:500;">Countrylink Broadband, India</span>
+              </li>
+            </ul>
+            <div class="map-responsive rounded-3 overflow-hidden mt-3" style="box-shadow:0 2px 12px rgba(0,0,0,0.10);">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d241317.1160990118!2d72.74109995!3d19.0821978!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b63c1b6e7e2b%3A0x1b6e7e2b1b6e7e2b!2sCountrylink%20Broadband%2C%20India!5e0!3m2!1sen!2sin!4v1710000000000!5m2!1sen!2sin" width="100%" height="180" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer mt-auto py-3" style="background: #061e32; color: #fff;">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-auto text-center">
+          <div class="footer-social">
+            <a href="https://www.facebook.com/countrylink" target="_blank"><i class="fab fa-facebook fa-lg mr-2"></i></a>
+            <a href="https://www.linkedin.com/in/countrylink/" target="_blank"><i class="fab fa-linkedin fa-lg mr-2"></i></a>
+            <a href="https://www.instagram.com/countrylink/" target="_blank"><i class="fab fa-instagram fa-lg mr-2"></i></a>
+            <a href="https://wa.me/9765009850" target="_blank"><i class="fab fa-whatsapp fa-lg mr-2"></i></a>
+            <a href="mailto:countrylinkq@gmail.com" target="_blank"><i class="fas fa-envelope fa-lg mr-2"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="row justify-content-center mt-2">
+        <div class="col-auto text-center" style="width:100%;">
+          <div style="font-size: 12px; color: #ffffff; margin-top: 4px;">&copy; 2025 Countrylink Broadband. All rights reserved.</div>
+          <div style="margin-bottom: 4px;">
+          <i class="fas fa-code"></i> Developed with ❤️ by 
+          <a href="https://www.linkedin.com/in/suraj-sonawane-76495564/" target="_blank"><strong>Suraj Sonawane</strong></a>
+      </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/jquery.slim.min.js"></script>
+  <script src="../js/bootstrap.bundle.min.js"></script>
+  <script src="../js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="../css/bootstrap.min.css" />
+
+  <!-- My CSS -->
+  <link rel="stylesheet" href="../css/style.css" class="rel" />
+  <link rel="stylesheet" href="../css/navbar_animation.css" class="rel" />
+
+  <!-- My fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Kanit&family=Poppins:wght@600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css"
+    integrity="sha384-AYmEC3Yw5cVb3ZcuHtOA93w35dYTsvhLPVnYs9eStHfGJvOvKxVfELGroGkvsg+p" crossorigin="anonymous" />
+
+  <title>Track - Countrylink</title>
+  <link rel="stylesheet" href="../css/track.css">
+</head>
+
+<body>
+  <!-- HEADER (copied from index.html) -->
+<section class="navbar-sec">
+  <nav class="navbar navbar-expand-lg fixed-top navbar-light ">
+    <div class="container">
+      <button class="navbar-toggler text-danger third-button" type="button" data-toggle="collapse"
+        data-target="#navbarSupportedContent22" aria-controls="#navbarSupportedContent22" aria-expanded="false"
+        aria-label="Toggle navigation">
+        <div class="animated-icon3"><span></span><span></span><span></span></div>
+      </button>
+
+      <!-- LOGO -->
+      <a class="navbar-brand" href="index.html">
+        <img src="../img/countrylink-logo.png" alt="Countrylink" height="45">
+      </a>
+
+      <div class="collapse navbar-collapse" id="navbarSupportedContent22">
+        <ul class="navbar-nav ml-auto">
+          <li class="nav-item active">
+            <a class="nav-link" href="index.html">Home<span class="sr-only">(current)</span></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="complaint.html">Complaint</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown"
+              aria-expanded="false">Plans</a>
+            <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <a class="dropdown-item" href="internet plan.html">Internet plans</a>
+              <a class="dropdown-item" href="ott.html">OTT subscriptions</a>
+              <div class="dropdown-divider"></div>
+              <a class="dropdown-item" href="#">Combo plans</a>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact Us</a>
+          </li>
+          <li class="nav-item">
+            <a href="registration.html" type="button" class="btn tombol">Sign up</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="loginDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+              <i class="fas fa-user-shield"></i>
+            </a>
+            <div class="dropdown-menu dropdown-menu-right" aria-labelledby="loginDropdown">
+              <a class="dropdown-item" href="user.html">Customer</a>
+              <a class="dropdown-item" href="admin.html">Admin</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</section>
+
+
+<!-- Particle background and foreground content -->
+<div id="tsparticles" style="position:fixed; inset:0; z-index:0;"></div>
+<div class="particle-content" style="position:relative; z-index:5;">
+  <div class="content text-center" style="padding-top:110px; color:#fff;">
+    <img src="../img/2.png" alt="Countrylink Gigafiber Broadband" class="track-logo">
+  </div>
+</div>
+
+<!-- Search bar (centered, stylish) -->
+<div class="track-search-wrapper">
+  <form id="trackSearchForm" class="track-search" role="search">
+    <input id="trackSearchInput" type="search" placeholder="Search status of your complaint" aria-label="Search" />
+    <button type="submit" class="track-search-btn">Search</button>
+  </form>
+  <div id="trackSearchResult" class="track-search-result" aria-live="polite"></div>
+</div>
+
+  
+
+<!-- Static footer: sits at bottom of the page (not fixed) -->
+<footer class="footer" style="background:transparent; color:#fff; padding:12px 0; margin-top:auto; z-index:20;"></footer>
+    <div class="container">
+        <div class="row justify-content-center mt-2">
+            <div class="col-auto text-center w-100">
+                <div style="font-size: 12px; color: #ffffff; margin-top: 4px;">
+                    &copy; 2025 Countrylink Broadband. All rights reserved.
+                </div>
+                <div style="margin-bottom: 4px;">
+                    <i class="fas fa-code"></i> Developed with ❤️ by
+                    <a href="https://www.linkedin.com/in/suraj-sonawane-76495564/" target="_blank" rel="noopener noreferrer">
+                        <strong>Suraj Sonawane</strong>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<style>
+/* Layout: make the page a column flex container so footer can sit at the bottom */
+html, body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+}
+
+/* Make main expand so footer stays at bottom */
+main { flex: 1 0 auto; }
+
+/* Particle canvas should cover viewport */
+#tsparticles { position: fixed; inset: 0; z-index: 0; }
+.particle-content { position: relative; z-index: 5; }
+
+/* Foreground content and logo */
+.content { padding-top: 110px; color: #fff; text-align: center; }
+.track-logo {
+  display: inline-block;
+  width: auto;
+  max-width: 220px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Footer styling kept minimal */
+.footer { height: auto; background: transparent; }
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+  .content { padding-top: 90px; }
+  .track-logo { max-width: 180px; width: 60%; }
+  .navbar-brand img { height: 42px; }
+}
+
+@media (max-width: 576px) {
+  .content { padding-top: 70px; }
+  .content h1 { font-size: 1.4rem; }
+  .content p { font-size: 1rem; }
+  .track-logo { max-width: 140px; width: 55%; }
+  .footer { padding: 12px 0; }
+  .navbar-brand img { height: 36px; }
+}
+</style>
+
+  <script src="../js/jquery.slim.min.js"></script>
+  <script src="../js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@2"></script>
+  <script src="../js/track.js"></script>
+  <script src="../js/script.js"></script>
+</body>
+
+</html>

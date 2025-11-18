@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <link rel="stylesheet" href="../css/bootstrap.min.css" />
+  <link rel="stylesheet" href="../css/style.css" class="rel" />
+  <link rel="stylesheet" href="../css/navbar_animation.css" class="rel" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Kanit&family=Poppins:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css"
+    integrity="sha384-AYmEC3Yw5cVb3ZcuHtOA93w35dYTsvhLPVnYs9eStHfGJvOvKxVfELGroGkvsg+p" crossorigin="anonymous" />
+  <title>Complaint - Countrylink</title>
+</head>
+<body style="background: linear-gradient(135deg, #e0f7fa 0%, #f8fafc 100%); min-height: 100vh;">
+  <!-- NAVBAR (from index.html) -->
+<section class="navbar-sec">
+  <nav class="navbar navbar-expand-lg fixed-top navbar-light ">
+    <div class="container">
+      <button class="navbar-toggler text-danger third-button" type="button" data-toggle="collapse"
+        data-target="#navbarSupportedContent22" aria-controls="navbarSupportedContent22" aria-expanded="false"
+        aria-label="Toggle navigation">
+        <div class="animated-icon3"><span></span><span></span><span></span></div>
+      </button>
+      <a class="navbar-brand" href="#">
+        <img src="../img/countrylink-logo.png" alt="Countrylink Logo" height="45">
+      </a>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent22">
+        <ul class="navbar-nav ml-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item active"><a class="nav-link" href="complaint.html">Complaint</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown"
+              aria-expanded="false">Plans</a>
+            <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <a class="dropdown-item" href="internet plan.html">Internet plans</a>
+              <a class="dropdown-item" href="ott.html">OTT subscriptions</a>
+              <div class="dropdown-divider"></div>
+              <a class="dropdown-item" href="#">Combo plans</a>
+            </div>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+          <li class="nav-item"><a href="registration.html" type="button" class="btn tombol">Sign up</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</section>
+
+  <style>
+    .complaint-wrapper {
+      width: 520px;
+      background: #fff;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.05);
+      margin: 0 auto 40px auto;
+    }
+    @media screen and (max-width: 600px) {
+      .complaint-wrapper { width: 95vw; min-width: 0; }
+    }
+    .complaint-wrapper h2 {
+      text-align: center;
+      margin-bottom: 24px;
+      font-size: 2rem;
+      font-weight: 700;
+      color: #037525;
+    }
+    .complaint-wrapper form label {
+      font-weight: 600;
+      color: #333;
+    }
+    .complaint-wrapper .form-control, .complaint-wrapper .form-control-file, .complaint-wrapper select {
+      border-radius: 8px;
+      margin-bottom: 18px;
+      font-size: 1rem;
+    }
+    .complaint-wrapper button {
+      height: 48px;
+      width: 100%;
+      margin-top: 10px;
+      border: none;
+      outline: none;
+      color: #fff;
+      font-size: 18px;
+      cursor: pointer;
+      border-radius: 30px;
+      background: linear-gradient(145deg, #d5a3ff 0%, #77a5f8 100%);
+      transition: transform 0.3s ease;
+    }
+    .complaint-wrapper button:hover {
+      transform: scale(0.98);
+    }
+  </style>
+  <div class="main-content" style="margin-top: 60px;">
+    <div style="max-width: 700px; margin: 0 auto 32px auto; text-align: center;">
+      <h1 style="font-size:2.2rem; font-weight:700; color:#222; margin-bottom: 10px;">Complaint Form</h1>
+      <p style="font-size:1.1rem; color:#444; margin-bottom: 0;">Please fill out the form below to submit your complaint. Our team will review your request and get back to you as soon as possible.</p>
+    </div>
+    <div class="complaint-wrapper">
+      <h2>Submit a Complaint</h2>
+      <form id="complaintForm" action="#" method="POST" enctype="multipart/form-data">
+        <div class="form-row">
+          <div class="form-group col-md-6">
+            <label for="name">Full Name</label>
+            <input type="text" class="form-control" id="name" name="name" required>
+          </div>
+          <div class="form-group col-md-6">
+            <label for="email">Email</label>
+            <input type="email" class="form-control" id="email" name="email" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group col-md-6">
+            <label for="phone">Phone Number</label>
+            <input type="tel" class="form-control" id="phone" name="phone" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="address">Address</label>
+          <input type="text" class="form-control" id="address" name="address" required>
+        </div>
+        <div class="form-row">
+          <div class="form-group col-md-6">
+            <label for="city">City</label>
+            <input type="text" class="form-control" id="city" name="city" required>
+          </div>
+          <div class="form-group col-md-6">
+            <label for="zip">Zip/Postal Code</label>
+            <input type="text" class="form-control" id="zip" name="zip" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="category">Complaint Category</label>
+          <select class="form-control" id="category" name="category" required>
+            <option value="">Select Category</option>
+            <option>Internet Down</option>
+            <option>Slow Speed</option>
+            <option>Billing Issue</option>
+            <option>Installation/Setup</option>
+            <option>Router/Device Issue</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="details">Complaint Details</label>
+          <textarea class="form-control" id="details" name="details" rows="5" required></textarea>
+        </div>
+        <div class="form-group">
+          <label for="attachment">Attachment (optional)</label>
+          <input type="file" class="form-control-file" id="attachment" name="attachment">
+        </div>
+        <button type="submit">Submit Complaint</button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('complaintForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const form = e.target;
+      const formData = new FormData(form);
+      // Send all form data including file to API endpoint
+      fetch('https://api.countrylinks.in/complaints', {
+        method: 'POST',
+        body: formData
+      })
+      .then(response => {
+        if (response.ok) {
+          alert('Complaint submitted successfully!');
+          form.reset();
+        } else {
+          alert('There was an error submitting your complaint.');
+        }
+      })
+      .catch(() => alert('There was an error submitting your complaint.'));
+    });
+  </script>
+
+  <footer class="footer mt-auto py-3" style="background: #061e32; color: #fff;">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-auto text-center">
+          <div class="footer-social">
+            <a href="https://www.facebook.com/countrylink" target="_blank"><i class="fab fa-facebook fa-lg mr-2"></i></a>
+            <a href="https://www.linkedin.com/in/countrylink/" target="_blank"><i class="fab fa-linkedin fa-lg mr-2"></i></a>
+            <a href="https://www.instagram.com/countrylink/" target="_blank"><i class="fab fa-instagram fa-lg mr-2"></i></a>
+            <a href="https://wa.me/9765009850" target="_blank"><i class="fab fa-whatsapp fa-lg mr-2"></i></a>
+            <a href="mailto:countrylinkq@gmail.com" target="_blank"><i class="fas fa-envelope fa-lg mr-2"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="row justify-content-center mt-2">
+        <div class="col-auto text-center" style="width:100%;">
+          <div style="font-size: 12px; color: #ffffff; margin-top: 4px;">&copy; 2025 Countrylink Broadband. All rights reserved.</div>
+          <div style="margin-bottom: 4px;">
+          <i class="fas fa-code"></i> Developed with ❤️ by 
+          <a href="https://www.linkedin.com/in/suraj-sonawane-76495564/" target="_blank"><strong>Suraj Sonawane</strong></a>
+      </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/jquery.slim.min.js"></script>
+  <script src="../js/bootstrap.bundle.min.js"></script>
+  <script src="../js/script.js"></script>
+</body>
+</html>

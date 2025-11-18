@@ -4,13 +4,25 @@ body {
   overflow-x: hidden;
 }
 
+/* Layout helpers for fixed navbar + sticky footer across templates */
+html, body { height: 100%; }
+body { display: flex; flex-direction: column; min-height: 100vh; padding-top: 110px; }
+main { flex: 1 0 auto; }
+
+/* Ensure fixed navbar sits above content and doesn't get covered */
+.navbar.fixed-top { z-index: 1060; }
+
+/* Small spacer utility if needed in templates */
+.navbar-fixed-spacer { height: 90px; }
+
 /* Description */
 
 .about {
-  margin-top: 180px;
+  margin-top: 100px;
+  padding-bottom: 40px;
 }
 
-about .flex-container {
+.about .flex-container {
   flex-direction: column;
   padding: 5rem;
   background: linear-gradient(111.95deg, #4e9f3d 0.36%, #f4a442 91.13%);
@@ -35,49 +47,56 @@ about .flex-container {
 }
 
 .about .info {
-  color: #ffffff;
+  color: #222222;
   font-family: "Roboto", sans-serif;
   font-weight: 400;
   font-size: 20px;
+  margin-bottom: 24px;
+  line-height: 1.7;
+  letter-spacing: 0.2px;
+  background: rgba(255,255,255,0.7);
+  border-radius: 8px;
+  padding: 12px 18px;
 }
 .card-about {
-  margin-top: 100px;
-  padding: 30px;
-  background-color: #ffffff;
-  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.25);
-  border-radius: 30px;
+  margin-top: 40px;
+  padding: 32px 24px;
+  background-color: #fff;
+  box-shadow: 0px 4px 24px rgba(0,0,0,0.12);
+  border-radius: 24px;
   display: flex;
-  overflow: hidden;
-  transform: scale(0.95);
-  height: 400px;
-  align-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  overflow: visible;
+  min-height: 320px;
+  align-items: stretch;
 }
 
 .card-about .card-featured {
-  background-color: rgb(255, 255, 255);
-  border-radius: 0px;
-  flex: 1;
-  align-items: center;
   background-color: transparent;
-  transform: scale(0.9);
+  border-radius: 16px;
+  flex: 1 1 180px;
+  align-items: flex-start;
+  display: flex;
+  flex-direction: column;
+  margin: 8px;
 }
 
 .card-about .rectangle {
-  width: 150px;
-  height: 120px;
+  width: 90px;
+  height: 90px;
   background-color: #4e9f3d;
-  border-radius: 20px;
-  margin: auto;
-  display: block;
+  border-radius: 16px;
+  margin: 0 auto 18px auto;
   display: flex;
+  align-items: center;
   justify-content: center;
-  transform: scale(0.9);
-  margin-bottom: 40px;
 }
 
 .card-about h1 {
-  font-size: 24px;
+  font-size: 20px;
   font-weight: 700;
+  margin-bottom: 8px;
 }
 
 p {
@@ -93,8 +112,10 @@ h1 {
 }
 
 .card-about .img {
-  padding-top: 25%;
-  padding-bottom: 25%;
+  padding: 0;
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
 }
 
 /* Navbar */
@@ -208,10 +229,13 @@ h1 {
 }
 
 .jumbotron img {
-  margin-left: auto;
   display: block;
-  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 100%;
+  height: auto;
   object-fit: contain;
+  border-radius: 18px;
 }
 
 /* Home */
@@ -237,7 +261,13 @@ h1 {
   height: 500px;
   background-color: #f7f6f2;
   padding: 30px 25px 30px 25px;
-  border: #4e9f3d solid;
+  border: 4px solid #4e9f3d;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  height: 100%;
+  margin-top: auto;
+  margin-bottom: 0;
   z-index: 0;
   transition: 0.5s;
 }
@@ -257,13 +287,13 @@ h1 {
 }
 
 .content p::after {
-  content: "/bulan";
+  content: "";
   font-weight: 400;
   size: 20px;
 }
 
 .content p::before {
-  content: "Rp. ";
+  content: "";
   font-weight: 400;
   size: 20px;
 }
@@ -328,6 +358,7 @@ h1 {
 .content.out .tombol-transparan {
   padding-left: 205px;
   padding-right: 205px;
+  margin-top: 24px;
 }
 
 .content .tombol-transparan:hover{
