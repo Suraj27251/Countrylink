@@ -4,7 +4,7 @@ window.addEventListener('load', function () {
     background: { color: { value: "transparent" } },
     particles: {
       number: { value: 100, density: { enable: true, area: 800 } },
-      color: { value: ["#f4a442"] }, // blue & pink particles
+      color: { value: ["#f4a442"] }, // particle color
       shape: { type: "circle" },
       opacity: { value: 0.6 },
       size: { value: { min: 1, max: 3 } },
@@ -12,8 +12,8 @@ window.addEventListener('load', function () {
         enable: true,
         speed: 1.5,
         direction: "none",
-        outModes: "bounce"
-      },1`11`
+        outModes: { default: "bounce" }
+      },
       links: {
         enable: true,
         distance: 130,
@@ -45,12 +45,13 @@ window.addEventListener('load', function () {
 });
 
 // Simple search handler for the track page
-document.addEventListener('DOMContentLoaded', function() {
+document.addEventListener('DOMContentLoaded', function () {
   var form = document.getElementById('trackSearchForm');
   var input = document.getElementById('trackSearchInput');
   var result = document.getElementById('trackSearchResult');
+
   if (form && input && result) {
-    form.addEventListener('submit', function(e) {
+    form.addEventListener('submit', function (e) {
       e.preventDefault();
       var q = input.value.trim();
       if (!q) {
@@ -59,7 +60,7 @@ document.addEventListener('DOMContentLoaded', function() {
       }
       result.textContent = 'Searching for "' + q + '" ...';
       // Placeholder: simulate async search
-      setTimeout(function(){
+      setTimeout(function () {
         result.textContent = 'No live search yet — this is a demo. Try "plans" or "Vishrantwadi".';
       }, 900);
     });
